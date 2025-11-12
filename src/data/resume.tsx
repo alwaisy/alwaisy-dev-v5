@@ -2,10 +2,10 @@ import { Icons } from "@/components/icons";
 import { HomeIcon, NotebookIcon } from "lucide-react";
 
 export const DATA = {
-  name: "Dillion Verma",
+  name: "Awais Alwaisy",
   initials: "DV",
-  url: "https://dillion.io",
-  location: "San Francisco, CA",
+  url: "https://alwaisy.dev",
+  location: "Lahore, PK",
   locationLink: "https://www.google.com/maps/place/sanfrancisco",
   description:
     "Software Engineer turned Entrepreneur. I love building things and helping people. Very active on Twitter.",
